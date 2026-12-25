@@ -1,0 +1,621 @@
+Student_ID,Name,Department,Gender,Age,Program,Attendance_Percent,Study_Hours_Per_Day,Previous_GPA,Math_Marks,Science_Marks,English_Marks,Semester,Scholarship
+STU1001,Student_001,Electrical,Male,22,Regular,87.8,4.6,1.78,60.0,59,57,Second,No
+STU1002,Student_002,Civil,MALE,20,Self-Financed,84.1,1.9,3.05,66.0,61,55,Fourth,No
+STU1003,Student_003,Electrical,Female,23,Regular,84.9,3.7,3.08,95.0,77,70,First,Yes
+STU1004,Student_004,Electronics,Female,22,Scholarship,67.3,4.2,3.26,72.0,82,76,Second,Yes
+STU1005,Student_005,Electronics,Female,23,self-financed,81.8,4.1,2.05,62.0,63,61,First,No
+STU1006,Student_006,Civil, female ,18,Self-Financed,80.1,4.1,3.24,79.0,80,88,Fourth,No
+STU1007,Student_007,Electronics,Female,23,Regular,79.9,4.2,2.62,78.0,73,76,Second,Yes
+STU1008,Student_008,civil ,Male,22,Regular,71.9,3.2,3.11,79.0,75,67,Second,Yes
+STU1009,Student_009,Electronics,Female,20,Regular,83.2,1.8,2.64,74.0,86,65,Fourth,No
+STU1010,Student_010,Computer,Male,22,Scholarship,83.6,3.6,2.52,57.0,55,57,First,Yes 
+STU1011,Student_011,Electronics,Male,23,Scholarship,80.9,5.2,,,74,73,Second,No
+STU1012,Student_012, electronics ,Male,20,Regular,58.9,1.7,3.02,84.0,98,71,First,No
+STU1013,Student_013,Computer,Male,21,Regular,70.0,3.0,3.44,70.0,65,52,Third,No
+STU1014,Student_014,Electrical, female ,24,Regular,,2.5,2.2,52.0,80,47,Fourth,No
+STU1015,Student_015,Computer,Male,22,Self-Financed,77.5,2.2,3.1,53.0,55,63,Third,No
+STU1016,Student_016,Computer,Female,21,Regular,,2.6,3.46,87.0,79,60,Second,No
+STU1017,Student_017,Electronics,Female,23,Regular,97.0,1.5,2.36,68.0,74,68,First,Yes
+STU1018,Student_018,Civil,Female,24,Regular,77.4,1.9,2.18,51.0,65,38,First,No
+STU1019,Student_019,Computer,Male,24,Regular,91.0,4.0,3.59,71.0,78,77,Second,Yes
+STU1020,Student_020,Computer,Male,18,Self-Financed,100.0,1.9,2.69,51.0,62,66,Fourth,Yes 
+STU1021,Student_021,Civil,Male,23,Self-Financed,71.1,1.9,2.8,36.0,70,,Third,Yes
+STU1022,Student_022,Electronics,Female,21,Regular,82.4,5.8,2.31,80.0,80,68,Third,Yes
+STU1023,Student_023,Electronics,Male,19,Regular,,3.9,3.41,77.0,77,72,First,Yes
+STU1024,Student_024,Electronics,other ,19,Self-Financed,98.5,3.8,2.43,73.0,69,66,First,No
+STU1025,Student_025,Mechanical,Male,20,Regular,81.4,3.3,2.69,66.0,73,81,Fourth,No
+STU1026,Student_026,Computer,Male,18,SCHOLARSHIP ,55.2,3.7,3.8,64.0,,54,First,No
+STU1027,Student_027,Mechanical,Female,23,Scholarship,93.3,3.9,3.81,90.0,84,82,Second,Yes
+STU1028,Student_028,Civil,Male,21,Self-Financed,78.9,5.0,3.26,99.0,82,91,Fourth,No
+STU1029,Student_029,Electrical,Male,24,Regular,,3.2,2.18,60.0,70,61,Fourth,No
+STU1030,Student_030,Electrical,Male,21,Scholarship,51.2,2.3,3.17,60.0,54,54,Second,No
+STU1031,Student_031,Mechanical,Female,23,Scholarship,81.5,1.9,2.77,67.0,76,51,Fourth,No
+STU1032,Student_032,Mechanical,Male,20,Regular,89.0,3.2,3.58,90.0,,100,Fourth,No
+STU1033,Student_033,Civil,Male,21,SCHOLARSHIP ,95.0,0.8,2.16,41.0,54,51,First,No
+STU1034,Student_034,Mechanical,Female,22,Self-Financed,84.0,4.3,2.93,83.0,89,72,Second,Yes
+STU1035,Student_035,Mechanical, female ,20,Self-Financed,74.5,3.0,3.31,42.0,42,27,Third,Yes 
+STU1036,Student_036,Electrical,Female,23,Regular,95.3,3.1,3.59,70.0,75,60,Third,No
+STU1037,Student_037,Mechanical,Female,23,Self-Financed,83.1,1.6,3.11,51.0,77,,Third,No
+STU1038,Student_038,Electrical,Male,19,Regular,82.3,3.7,3.58,61.0,,67,Third,Yes 
+STU1039,Student_039,Computer,Female,24,Regular,100.0,3.3,2.94,78.0,90,82,Second,Yes
+STU1040,Student_040,Civil,Male,22,Scholarship,72.0,2.8,3.92,74.0,88,76,Second,No
+STU1041,Student_041,Electrical,Male,20,Regular,63.2,3.2,4.0,85.0,77,77,Third,No
+STU1042,Student_042,Computer,Male,21,Regular,86.7,4.8,3.05,78.0,,82,Fourth,No
+STU1043,Student_043,Electrical,Female,20,Scholarship,89.6,2.1,2.02,33.0,62,40,Second,No
+STU1044,Student_044,Computer,Male,24,Self-Financed,76.9,4.4,3.04,74.0,91,94,Third,No
+STU1045,Student_045,Electronics,Male,21,Regular,72.2,5.4,2.92,90.0,77,66,Second,No
+STU1046,Student_046,Computer,Male,19,Self-Financed,92.9,0.0,2.42,38.0,50,41,Second,Yes
+STU1047,Student_047,Computer,Male,23,Self-Financed,86.6,3.8,3.16,93.0,79,72,Third,No
+STU1048,Student_048,Computer,Female,23,Self-Financed,66.4,3.1,3.03,62.0,,73,Third,No
+STU1049,Student_049,Computer,Male,18,Self-Financed,77.1,,2.36,58.0,84,80,Third,No
+STU1050,Student_050,Mechanical,Other,22,Regular,64.1,4.3,3.95,58.0,70,79,Fourth,No
+STU1051,Student_051,Electrical,Female,22,Self-Financed,56.5,1.3,2.62,59.0,58,33,Second,Yes
+STU1052,Student_052,Civil,Male,21,Self-Financed,85.0,4.3,3.1,65.0,54,61,Fourth,No
+STU1053,Student_053,Electrical,Female,20,Regular,81.1,2.3,3.65,67.0,72,59,Fourth,No
+STU1054,Student_054,Civil,Male,19,Regular,46.6,5.6,4.0,57.0,72,67,First,Yes
+STU1055,Student_055,Computer,Female,21,Self-Financed,87.1,6.3,2.94,77.0,87,59,Third,No
+STU1056,Student_056, ELECTRICAL,Male,18,Self-Financed,63.7,4.1,3.03,63.0,76,57,Second,No
+STU1057,Student_057,Computer,Female,20,Regular,55.8,0.8,3.12,33.0,63,54,Fourth,No
+STU1058,Student_058,COMPUTER,Male,20,Self-Financed,83.0,3.8,3.06,78.0,80,82,Fourth, yes 
+STU1059,Student_059,Electrical,Male,21,Regular,88.3,5.4,2.6,76.0,74,81,First,Yes
+STU1060,Student_060,Computer,Male,22,Regular,66.1,2.9,3.46,58.0,69,75,First,No
+STU1061,Student_061,Computer,Male,19, regular,77.8,4.3,2.28,68.0,62,52,Second,No
+STU1062,Student_062,Computer,Male,19,Scholarship,48.4,1.0,2.34,68.0,76,53,Second,Yes
+STU1063,Student_063,Electronics,Male,20,Scholarship,81.6,3.4,3.28,67.0,63,88,First,No
+STU1064,Student_064,Electronics,Male,19,Self-Financed,100.0,4.0,2.65,67.0,68,55,Fourth,No
+STU1065,Student_065,Electrical,Female,19,Regular,86.3,3.9,3.54,88.0,91,84,Second,Yes
+STU1066,Student_066,Electrical,Female,23,Regular,100.0,5.2,2.99,93.0,98,80,Third,No
+STU1067,Student_067,Electronics,Female,24,SCHOLARSHIP ,100.0,4.5,2.86,81.0,82,68,First,No
+STU1068,Student_068,Computer,Male,20,Regular,54.8,3.0,3.4,84.0,79,65,Third,No
+STU1069,Student_069, ELECTRICAL,Female,23,Regular,76.3,1.3,2.67,62.0,62,64,Third,No
+STU1070,Student_070,Computer,Male,19,Regular,81.6,1.5,2.59,67.0,60,55,Third,No
+STU1071,Student_071,Electrical,Female,22,Scholarship,83.1,5.5,2.23,65.0,66,,Third,Yes
+STU1072,Student_072,Mechanical,Male,24,Self-Financed,100.0,3.1,2.92,100.0,88,68,Second,No
+STU1073,Student_073,Electronics,Female,20,Self-Financed,81.6,3.2,3.04,59.0,84,63,Second,No
+STU1074,Student_074,Computer,Male,21, regular,60.6,2.6,2.53,64.0,55,67,First,Yes
+STU1075,Student_075,Computer,Female,18,Regular,76.7,3.2,2.97,69.0,70,65,Second,No
+STU1076,Student_076,Electronics,Male,23,Regular,67.2,2.4,2.63,61.0,76,55,Fourth,No
+STU1077,Student_077,Computer,Male,18,Regular,76.1,5.6,2.51,91.0,85,,Fourth,No
+STU1078,Student_078,Computer,Male,19,Self-Financed,90.8,4.9,3.64,97.0,72,81,First,No
+STU1079,Student_079,Computer,Male,19,Regular,75.8,3.8,,71.0,78,80,Second,No
+STU1080,Student_080,Electronics,Male,19,Regular,90.2,4.5,2.97,88.0,98,85,Second,NO
+STU1081,Student_081,Electrical,Male,23,Self-Financed,55.6,3.9,3.11,52.0,73,50,Third,No
+STU1082,Student_082,Electronics,Female,19,Regular,65.0,3.0,2.83,51.0,50,61,Fourth,No
+STU1083,Student_083,Computer,Female,19,Regular,65.0,1.6,3.46,49.0,68,63,Fourth,No
+STU1084,Student_084,Electrical,Male,22,Regular,59.7,3.7,2.68,,78,77,First,No
+STU1085,Student_085,Electrical,Female,22,Scholarship,79.7,4.4,2.82,63.0,75,65,Third,No
+STU1086,Student_086,Civil,Female,20,Regular,61.9,5.4,2.57,48.0,50,55,First,No
+STU1087,Student_087,Civil,Female,24,Self-Financed,83.3,4.1,1.69,47.0,68,62,Fourth,No
+STU1088,Student_088,Civil,Male,21,Regular,71.1,3.2,3.39,72.0,,54,First,No
+STU1089,Student_089,Computer,Male,23,Regular,71.0,4.0,2.32,62.0,73,71,First,No
+STU1090,Student_090,Civil,Female,22,Regular,79.5,3.9,2.77,81.0,97,76,Second,No
+STU1091,Student_091,Electrical,Male,19,Self-Financed,75.4,1.5,2.72,41.0,53,59,First,No
+STU1092,Student_092, electronics ,Male,24,Regular,83.6,3.3,2.91,56.0,56,72,First,No
+STU1093,Student_093,Civil,Male,23,Regular,69.5,5.0,3.72,90.0,96,91,Third,No
+STU1094,Student_094,civil ,Male,20,Regular,60.4,2.0,3.57,85.0,73,59,Fourth,No
+STU1095,Student_095,mechanical,Male,20,Self-Financed,82.6,1.7,3.1,61.0,68,63,First,Yes
+STU1096,Student_096,Electronics,Male,18,Regular,66.4,2.8,2.47,75.0,90,74,Fourth,No
+STU1097,Student_097,Computer,Male,20,Regular,52.0,2.4,2.86,71.0,67,75,Second,No
+STU1098,Student_098,Electronics,Male,24,Regular,87.1,3.4,2.85,65.0,75,71,Third,No
+STU1099,Student_099,Civil,Female,23,Self-Financed,100.0,5.9,2.62,69.0,64,75,Third,No
+STU1100,Student_100,Civil,MALE,19,Self-Financed,82.8,3.8,2.12,70.0,85,74,Second,No
+STU1101,Student_101,Electronics,other ,23,Regular,97.9,4.7,2.71,100.0,100,70,Fourth,Yes
+STU1102,Student_102,Electronics,other ,18,Scholarship,,3.0,2.49,56.0,57,83,Second,Yes
+STU1103,Student_103,Mechanical,Male,18,Regular,43.5,1.1,1.85,20.0,45,27,Fourth,No
+STU1104,Student_104,Electronics,Male,19,Self-Financed,87.5,2.3,3.16,71.0,68,61,Second,No
+STU1105,Student_105,Computer,Female,23,Regular,78.3,4.1,3.19,,82,100,Third,No
+STU1106,Student_106,Mechanical,Female,23,Regular,75.8,0.9,3.38,71.0,83,68,Fourth,No
+STU1107,Student_107,Electronics,Male,20,Scholarship,91.0,3.3,3.29,70.0,73,60,First,No
+STU1108,Student_108,Electronics,Female,22,Scholarship,73.1,3.8,2.51,64.0,86,70,Fourth,No
+STU1109,Student_109,Computer,Female,19,Self-Financed,78.8,3.6,2.12,83.0,77,66,Second,NO
+STU1110,Student_110,Civil,Male,19,Regular,57.5,2.2,2.21,50.0,34,54,Fourth,No
+STU1111,Student_111,COMPUTER,Male,24,Regular,41.9,2.7,2.2,58.0,70,67,Second,No
+STU1112,Student_112,Computer,Female,21,Regular,68.1,2.4,2.84,52.0,62,51,Third,Yes
+STU1113,Student_113,Computer,Male,19,Regular,89.4,3.6,3.08,95.0,100,100,First,No
+STU1114,Student_114,Electronics,Male,19,Self-Financed,64.6,6.7,3.03,79.0,74,67,Third,Yes
+STU1115,Student_115,Electronics,Male,18,self-financed,84.1,2.6,2.57,62.0,63,71,Fourth,Yes
+STU1116,Student_116,Computer,Female,19,Self-Financed,95.3,5.1,3.38,75.0,75,50,Fourth,No
+STU1117,Student_117,Civil,Female,24,Regular,97.2,5.0,1.27,67.0,56,67,Fourth,No
+STU1118,Student_118,Computer,Male,19,Self-Financed,97.2,2.4,3.1,70.0,64,51,Fourth,No
+STU1119,Student_119,Electronics,MALE,20,Scholarship,71.6,,3.23,74.0,72,72,First,No
+STU1120,Student_120,Mechanical,Female,18,Regular,66.9,6.5,3.4,89.0,90,85,Second,No
+STU1121,Student_121,Civil,Male,19, regular,90.0,4.2,3.26,67.0,70,56,Second,No
+STU1122,Student_122,Mechanical,Other,18,self-financed,,2.2,3.05,69.0,59,59,Second,No
+STU1123,Student_123,civil ,Female,23,Scholarship,84.6,3.0,2.63,81.0,100,81,First,No
+STU1124,Student_124,Mechanical,Female,22,Regular,84.0,4.7,2.87,53.0,54,44,Second,No
+STU1125,Student_125,Electrical,Male,19,Self-Financed,75.9,,2.05,85.0,78,75,Fourth,No
+STU1126,Student_126,COMPUTER,Female,23,Regular,60.2,3.7,2.95,62.0,59,49,Second,No
+STU1127,Student_127,Electrical,Female,18,Self-Financed,62.6,2.4,2.51,76.0,74,76,Fourth,No
+STU1128,Student_128,Computer,Male,20,Self-Financed,85.1,4.5,1.75,56.0,51,66,First,No
+STU1129,Student_129,Civil,Female,21,Regular,75.6,2.6,3.44,79.0,64,85,Fourth,No
+STU1130,Student_130,Electrical,Female,24,Regular,65.5,4.3,1.92,69.0,58,63,First,No
+STU1131,Student_131,Mechanical,Male,21,Scholarship,67.6,4.0,3.07,51.0,54,51,Second,Yes
+STU1132,Student_132,Electronics,Male,19,Regular,76.1,2.6,2.93,51.0,54,52,Fourth,No
+STU1133,Student_133,Computer,Other,22,SCHOLARSHIP ,75.1,3.7,2.84,47.0,60,65,Second,Yes
+STU1134,Student_134,Computer,Male,23,Self-Financed,68.9,3.0,1.96,49.0,35,34,Fourth,No
+STU1135,Student_135,Civil,Male,18,Regular,83.9,3.7,2.98,78.0,89,,Fourth,Yes
+STU1136,Student_136,Computer,Male,19,Regular,80.5,2.9,2.64,68.0,73,69,Second,No
+STU1137,Student_137,Electrical,Male,22,Regular,68.1,4.1,2.88,86.0,81,,Second,Yes
+STU1138,Student_138,Mechanical,Male,21,Regular,67.2,3.4,2.84,79.0,57,78,Second,No
+STU1139,Student_139,Electrical,Male,19,Self-Financed,72.0,4.2,2.03,66.0,81,64,Third,No
+STU1140,Student_140,Electrical,Female,20,Scholarship,74.9,0.8,3.06,52.0,50,68,Third,No
+STU1141,Student_141,Mechanical,Female,19,Self-Financed,80.9,3.2,3.01,64.0,53,64,First,No
+STU1142,Student_142,Civil,Female,20,Self-Financed,68.6,2.8,2.02,48.0,66,44,Third,Yes
+STU1143,Student_143,Computer,Female,20,Regular,71.0,0.8,2.09,41.0,58,45,Fourth,Yes
+STU1144,Student_144, electronics ,Male,21,Self-Financed,79.8,0.0,2.98,73.0,82,85,Third,No
+STU1145,Student_145,Civil,Female,18,self-financed,64.8,3.4,2.53,65.0,51,69,First,No
+STU1146,Student_146,Electronics,Male,18,Regular,65.8,2.4,2.89,64.0,67,60,First,No
+STU1147,Student_147,Computer,Male,18,SCHOLARSHIP ,67.3,3.4,2.64,84.0,71,84,First,No
+STU1148,Student_148,Computer,Male,23,Scholarship,67.9,2.3,2.49,66.0,66,72,First,Yes
+STU1149,Student_149,Civil,Male,22,Regular,69.8,1.6,2.27,48.0,69,47,Third,No
+STU1150,Student_150,Civil,Male,18,Regular,61.2,5.8,3.47,69.0,84,66,Fourth,No
+STU1151,Student_151,Computer,Female,21,Regular,86.9,5.0,3.46,68.0,78,47,Fourth,No
+STU1152,Student_152,Electrical,Female,22,Self-Financed,73.7,3.0,2.54,,69,57,First,No
+STU1153,Student_153,Mechanical,Male,24,Self-Financed,78.5,4.6,1.78,53.0,54,50,Third,No
+STU1154,Student_154,Civil,Other,20,SCHOLARSHIP ,50.6,4.4,3.52,69.0,85,83,Third,No
+STU1155,Student_155,Electrical,MALE,24,Regular,63.5,3.8,3.17,72.0,71,83,Second,Yes
+STU1156,Student_156,Electronics,MALE,21,Regular,61.0,0.1,2.87,43.0,55,37,Fourth,Yes
+STU1157,Student_157,Electronics,Male,24,Self-Financed,75.8,4.8,3.07,,55,,Third,Yes
+STU1158,Student_158,Electronics,Male,22,Regular,73.2,3.6,3.33,62.0,59,54,Fourth,No
+STU1159,Student_159,Computer, female ,23,SCHOLARSHIP ,87.4,5.3,,62.0,83,65,First,No
+STU1160,Student_160,Electronics,other ,24,Self-Financed,63.2,0.0,2.7,37.0,57,43,Second,Yes
+STU1161,Student_161,Mechanical,Male,21,Regular,86.0,1.5,2.87,63.0,74,57,First,No
+STU1162,Student_162,Civil,Male,24,Regular,70.0,4.7,2.68,49.0,70,37,Third,NO
+STU1163,Student_163,Mechanical,Male,18,Regular,89.3,4.3,1.9,60.0,81,51,Third,No
+STU1164,Student_164,Computer,Female,22,Regular,61.4,3.3,2.17,,30,33,Third,No
+STU1165,Student_165,Electrical,Female,18,Self-Financed,54.9,2.2,2.97,60.0,44,47,Second,No
+STU1166,Student_166,Electronics,Female,19,Regular,68.5,3.9,2.98,66.0,79,65,First,No
+STU1167,Student_167,Computer,Male,20, regular,53.4,3.5,3.72,75.0,71,72,Third,Yes
+STU1168,Student_168,Computer,Female,23,Self-Financed,67.5,1.2,3.06,68.0,78,65,Second,No
+STU1169,Student_169,Mechanical,Male,24,Self-Financed,72.1,2.2,3.09,57.0,81,65,Fourth,No
+STU1170,Student_170,Computer,Male,19,Regular,86.6,,3.72,77.0,74,81,Fourth,No
+STU1171,Student_171,Computer,Female,24,Regular,60.7,1.0,3.16,38.0,35,47,Third,Yes
+STU1172,Student_172,Computer,Male,21,Regular,72.0,4.7,2.3,80.0,81,90,First,No
+STU1173,Student_173, ELECTRICAL,Male,19,Self-Financed,79.3,1.5,3.27,64.0,84,57,First,No
+STU1174,Student_174,Electrical,Female,20,Self-Financed,59.2,5.8,3.0,75.0,79,85,Third,Yes 
+STU1175,Student_175,Electronics,other ,24,Regular,52.3,2.8,2.88,51.0,54,27,First,Yes
+STU1176,Student_176,Electronics,Male,20,Self-Financed,91.3,4.4,2.8,66.0,79,71,Fourth,No
+STU1177,Student_177,Electrical,Female,22,Self-Financed,89.3,2.0,1.86,79.0,64,68,Fourth,No
+STU1178,Student_178,Civil,Male,21,Self-Financed,67.6,3.5,3.06,81.0,,76,Fourth,No
+STU1179,Student_179,Mechanical,Male,24,self-financed,85.2,3.3,2.4,69.0,74,89,Second,No
+STU1180,Student_180,Computer,Male,22,Regular,73.1,3.7,2.41,66.0,75,65,Fourth,No
+STU1181,Student_181,Electronics,Male,20,Regular,68.6,2.2,2.33,67.0,74,67,Third,No
+STU1182,Student_182, ELECTRICAL,Male,19,Self-Financed,82.3,2.0,3.22,57.0,56,72,First,Yes
+STU1183,Student_183,Electronics,Female,22,Scholarship,,2.3,2.38,50.0,44,53,Fourth,Yes
+STU1184,Student_184,Electronics,Female,18,Regular,100.0,3.6,1.83,47.0,64,58,Third,No
+STU1185,Student_185,Computer,Female,23,Regular,65.0,3.3,2.95,49.0,53,46,First,No
+STU1186,Student_186,Computer,Other,20,Regular,92.1,2.8,,78.0,73,79,Third,Yes 
+STU1187,Student_187,Civil,Male,18,Self-Financed,78.1,3.1,2.49,54.0,50,52,First,Yes
+STU1188,Student_188,Civil,Female,22, regular,100.0,3.6,3.12,57.0,84,56,First,No
+STU1189,Student_189,Electronics,Female,19,Regular,,2.0,2.08,77.0,71,56,Second,No
+STU1190,Student_190,Mechanical,Male,20,Self-Financed,86.8,0.0,3.42,56.0,58,62,Fourth,Yes
+STU1191,Student_191,Computer,Female,18,self-financed,84.2,4.4,3.18,59.0,73,76,First,Yes
+STU1192,Student_192,Computer,Female,20,Regular,61.4,6.0,,65.0,58,64,Fourth, yes 
+STU1193,Student_193,Mechanical,other ,23,Self-Financed,90.6,0.8,3.1,85.0,75,85,Second,No
+STU1194,Student_194,Electronics,Male,20,Self-Financed,71.6,1.9,1.33,55.0,51,69,First,Yes
+STU1195,Student_195,Electrical,Male,24,Regular,,3.3,3.12,76.0,85,98,First,NO
+STU1196,Student_196,Computer,Female,23,Regular,47.0,4.0,1.63,73.0,84,61,Second,Yes
+STU1197,Student_197,Electronics, female ,20,Scholarship,100.0,4.5,3.43,100.0,90,66,Fourth,No
+STU1198,Student_198,Computer,Female,20,Regular,97.5,4.3,3.21,,89,71,First,No
+STU1199,Student_199,Computer,Male,21,Regular,98.4,1.7,2.66,92.0,89,81,Fourth,No
+STU1200,Student_200,Electronics,Male,18,Self-Financed,76.5,5.6,2.65,58.0,50,52,First,No
+STU1201,Student_201, ELECTRICAL,Female,21,Regular,86.9,2.3,1.97,79.0,72,48,Second,Yes 
+STU1202,Student_202,Computer, female ,23,Scholarship,72.3,2.9,,67.0,82,71,Third,No
+STU1203,Student_203,Civil,Male,23,Self-Financed,81.8,2.7,1.55,50.0,74,38,First,No
+STU1204,Student_204,Civil,Female,20,Regular,86.0,0.0,1.83,65.0,52,52,Second,No
+STU1205,Student_205,Computer,Female,24,Regular,58.2,4.7,2.29,66.0,62,56,First,No
+STU1206,Student_206,Mechanical,Male,22,Regular,65.4,4.3,3.3,93.0,94,100,Third,Yes
+STU1207,Student_207,Mechanical,other ,22,Regular,72.7,3.3,3.4,51.0,51,51,Fourth,No
+STU1208,Student_208,Civil,other ,24,Self-Financed,72.3,5.2,3.21,73.0,75,77,First,No
+STU1209,Student_209,Civil,Male,22,Regular,87.9,2.8,3.85,69.0,70,64,Third,No
+STU1210,Student_210,Computer,Male,23,Scholarship,81.0,3.2,3.3,72.0,62,75,First,No
+STU1211,Student_211,Computer,Male,21,Scholarship,85.2,3.6,3.4,89.0,90,92,Third,No
+STU1212,Student_212,Electronics,Male,23,Scholarship,80.8,4.4,,69.0,85,72,First,No
+STU1213,Student_213,Electronics,Female,18,Regular,75.2,0.5,3.89,71.0,71,80,Fourth,No
+STU1214,Student_214,Electrical,other ,22,Scholarship,75.7,,2.37,62.0,65,59,Fourth,No
+STU1215,Student_215,Electrical,Male,21,Self-Financed,73.9,6.2,1.9,64.0,80,71,First,No
+STU1216,Student_216,Computer,Male,20,Regular,96.7,5.4,3.05,,100,91,First,No
+STU1217,Student_217,Computer, female ,18,Regular,100.0,4.2,3.66,82.0,89,73,Second,No
+STU1218,Student_218,Electronics,Male,22,SCHOLARSHIP ,76.9,3.7,3.1,81.0,96,82,Third,No
+STU1219,Student_219,Computer,Male,19,Regular,57.1,2.0,3.53,51.0,79,59,Fourth,No
+STU1220,Student_220,Computer,Female,19,Regular,65.1,2.9,3.3,42.0,66,48,Second,No
+STU1221,Student_221,civil ,Female,18,SCHOLARSHIP ,68.0,-2.0,2.47,79.0,72,59,Second,No
+STU1222,Student_222,Civil,Female,19,Self-Financed,79.2,1.7,2.82,74.0,78,59,Second,No
+STU1223,Student_223,Civil,MALE,18,Regular,65.4,1.8,3.65,77.0,63,65,Second,No
+STU1224,Student_224,Electronics,Female,18,Regular,67.3,3.2,2.53,60.0,69,70,Fourth, yes 
+STU1225,Student_225,Electrical,other ,23,Regular,79.5,2.6,2.7,,76,79,Fourth,Yes
+STU1226,Student_226,Civil,Female,19,Regular,84.6,0.5,3.1,73.0,86,66,Third,No
+STU1227,Student_227,Electronics,Male,24,Regular,53.2,1.3,2.28,51.0,70,62,First,No
+STU1228,Student_228,Mechanical,Female,22,Self-Financed,63.5,4.5,3.5,74.0,82,45,First,Yes 
+STU1229,Student_229,Electronics,Male,19,Regular,63.2,3.0,2.89,68.0,79,54,Fourth,Yes
+STU1230,Student_230,Civil,Male,19,Regular,73.2,1.8,2.76,70.0,72,65,Third,No
+STU1231,Student_231,Computer,Female,21,Scholarship,74.9,6.9,3.62,82.0,72,57,Third,Yes
+STU1232,Student_232,Electronics,Male,18,Regular,87.7,,2.63,58.0,70,44,First,No
+STU1233,Student_233,Electronics,Male,24,Regular,57.0,2.4,3.34,54.0,46,75,Fourth,No
+STU1234,Student_234,Civil,Female,20,Regular,75.9,2.6,4.0,74.0,85,65,Third,No
+STU1235,Student_235,Electronics,Male,22,Scholarship,79.2,3.2,2.82,61.0,80,61,First,No
+STU1236,Student_236,Electrical,Male,18,Self-Financed,85.3,2.8,3.17,63.0,77,72,Second,Yes 
+STU1237,Student_237,Civil,Female,24,Regular,81.6,1.1,2.5,55.0,57,56,Second,Yes 
+STU1238,Student_238,Computer,MALE,21,Scholarship,58.0,3.6,3.22,59.0,61,75,Third,No
+STU1239,Student_239,Electronics,Female,20,Scholarship,90.6,1.7,3.12,72.0,73,77,Fourth,No
+STU1240,Student_240,Electronics,Female,20,Self-Financed,69.4,1.6,2.54,61.0,67,52,Fourth,Yes
+STU1241,Student_241,Electrical,Female,23,Scholarship,77.2,3.4,2.66,49.0,69,51,Fourth,No
+STU1242,Student_242,Electronics,Other,24,Regular,78.8,4.1,1.84,52.0,47,60,Third,No
+STU1243,Student_243,Electronics,Female,22,Self-Financed,82.0,4.5,3.26,87.0,92,90,Second,NO
+STU1244,Student_244,Computer,Female,22,Regular,76.8,2.2,2.49,61.0,57,42,First,No
+STU1245,Student_245,Electronics,Male,19,Self-Financed,72.7,3.3,3.48,62.0,79,65,Second,No
+STU1246,Student_246,Computer,Male,23,Self-Financed,98.5,5.9,2.29,82.0,93,73,First, yes 
+STU1247,Student_247,Civil,Female,24,Scholarship,60.4,2.7,2.44,79.0,82,,Third,Yes
+STU1248,Student_248,Electrical, female ,22,Scholarship,99.4,5.1,2.86,76.0,82,91,Third, yes 
+STU1249,Student_249,Electronics,Male,22,Scholarship,74.2,0.0,1.68,47.0,47,43,Second,No
+STU1250,Student_250,Electrical,Male,20,Regular,78.4,0.8,3.63,76.0,62,68,First,No
+STU1251,Student_251,Electrical,Male,21,Scholarship,67.8,3.0,2.51,85.0,100,81,Second,No
+STU1252,Student_252,Civil,Male,19,Regular,98.6,3.5,3.61,97.0,87,100,First,Yes
+STU1253,Student_253,Electrical,Male,18,Scholarship,73.7,5.1,3.23,81.0,94,87,Second,No
+STU1254,Student_254,Electronics,Male,19,Self-Financed,73.4,18.0,2.92,71.0,73,84,First,No
+STU1255,Student_255,Electrical,Male,20,Self-Financed,97.5,,2.43,72.0,81,56,Fourth,No
+STU1256,Student_256,Civil,other ,22,Scholarship,82.6,4.8,3.12,77.0,73,75,Second,Yes
+STU1257,Student_257,Civil,Male,23,Regular,73.1,3.9,3.14,91.0,92,69,Second,No
+STU1258,Student_258,Mechanical,other ,18,Regular,71.8,2.2,2.68,76.0,100,74,Second,No
+STU1259,Student_259,Electronics,Female,21,Scholarship,67.0,4.5,2.96,63.0,72,47,Fourth,No
+STU1260,Student_260,Electronics,Female,20,Scholarship,63.6,3.5,2.56,67.0,54,50,First,No
+STU1261,Student_261,Civil,Male,19,Regular,67.8,5.9,2.23,79.0,100,88,First,No
+STU1262,Student_262,Computer,Male,22,Self-Financed,78.6,4.3,2.92,55.0,67,72,First,Yes
+STU1263,Student_263,Computer,Female,20,Self-Financed,76.0,2.0,2.16,66.0,74,68,First,No
+STU1264,Student_264,civil ,Female,23,Scholarship,82.8,4.2,2.48,67.0,70,59,Fourth,No
+STU1265,Student_265,Civil,MALE,22,self-financed,100.0,2.9,2.99,73.0,81,67,First,No
+STU1266,Student_266,Civil,Female,21,Self-Financed,76.3,2.3,2.42,86.0,78,79,First,No
+STU1267,Student_267,Computer,Male,23,Self-Financed,82.4,1.9,2.51,46.0,69,61,Second,No
+STU1268,Student_268,Mechanical,Female,21,Regular,80.3,4.1,3.06,53.0,61,68,Third,No
+STU1269,Student_269,Electronics,Male,18,Scholarship,60.3,1.1,2.4,48.0,59,66,Second,No
+STU1270,Student_270,Electrical,Female,21,Regular,93.1,2.7,3.46,75.0,85,79,Fourth,No
+STU1271,Student_271,Civil,Male,18,Self-Financed,64.7,4.7,3.11,70.0,84,69,Second,No
+STU1272,Student_272,Computer,Female,18,Self-Financed,70.3,1.8,2.82,57.0,67,82,First,No
+STU1273,Student_273,Civil,Male,23,Scholarship,,4.6,2.22,76.0,88,83,Third,No
+STU1274,Student_274,Civil,Female,19,Regular,80.4,4.9,2.83,70.0,62,64,Fourth,No
+STU1275,Student_275,Civil,Male,21,Self-Financed,63.8,3.7,3.74,71.0,46,65,Fourth,No
+STU1276,Student_276, electronics ,Male,20,self-financed,73.1,0.3,2.23,48.0,61,58,Second,No
+STU1277,Student_277,Computer,Male,19,Self-Financed,91.1,1.2,3.44,57.0,66,66,Second,Yes
+STU1278,Student_278,Electrical,Male,18,SCHOLARSHIP ,77.2,2.5,2.93,89.0,84,80,First,No
+STU1279,Student_279,Electronics,MALE,21,Scholarship,72.2,2.4,3.21,67.0,78,72,Third,No
+STU1280,Student_280,Electronics,Male,23,Regular,73.9,3.4,3.28,82.0,absent,78,First,No
+STU1281,Student_281,Computer,Male,23,Regular,72.8,3.3,2.7,69.0,59,47,First,No
+STU1282,Student_282,Mechanical,Male,21,Regular,75.0,3.6,2.95,68.0,79,77,Second,No
+STU1283,Student_283,Mechanical,Female,21,Regular,94.4,2.4,2.29,68.0,52,69,First,No
+STU1284,Student_284,Mechanical,Female,19,Self-Financed,81.9,3.4,2.71,44.0,54,54,Second,No
+STU1285,Student_285,Mechanical,Male,19,Scholarship,80.9,3.7,,70.0,77,,Fourth,No
+STU1286,Student_286,Computer,Male,23,Self-Financed,67.7,1.6,3.17,,70,48,Fourth,No
+STU1287,Student_287,Computer,Male,20, regular,58.3,1.3,3.24,80.0,78,52,Third,No
+STU1288,Student_288,Electrical,Male,23,Regular,79.5,4.6,2.93,86.0,87,94,Fourth,No
+STU1289,Student_289,Civil,Female,21,Regular,100.0,4.4,1.97,83.0,90,71,Second,Yes 
+STU1290,Student_290,Civil,Male,22,Regular,100.0,3.3,2.89,80.0,71,65,Fourth,Yes
+STU1291,Student_291,Computer,Male,18,Self-Financed,100.0,4.3,3.65,76.0,68,70,First,No
+STU1292,Student_292,Computer,Male,22,Regular,84.4,6.3,3.6,79.0,79,50,Second,No
+STU1293,Student_293, electronics ,Male,21,Self-Financed,50.2,2.9,3.48,61.0,76,73,Fourth,No
+STU1294,Student_294,Electrical,Female,19,Scholarship,79.2,2.8,2.18,54.0,62,69,Second,Yes
+STU1295,Student_295,Electrical,Female,22,Self-Financed,74.8,5.2,3.2,67.0,84,62,Fourth,No
+STU1296,Student_296,Electrical, female ,21,Self-Financed,69.9,4.8,3.05,74.0,73,69,First,Yes
+STU1297,Student_297,Electronics,Male,19,Regular,66.0,5.6,3.06,51.0,65,77,First,Yes
+STU1298,Student_298,Computer,Male,19,Scholarship,90.2,2.7,3.32,67.0,71,,Fourth,Yes
+STU1299,Student_299,Electronics,Male,23,Regular,68.1,4.1,2.44,65.0,45,64,Fourth,Yes
+STU1300,Student_300,Electrical,Female,22,Regular,87.3,3.4,2.16,78.0,85,72,First,Yes
+STU1301,Student_301, ELECTRICAL, female ,24,Regular,82.7,3.1,2.52,54.0,56,55,First,Yes
+STU1302,Student_302,civil ,Female,24,Regular,82.0,6.2,2.29,72.0,77,76,Second,NO
+STU1303,Student_303,Electronics,Male,18,Regular,72.4,2.3,1.87,81.0,98,57,Third,Yes
+STU1304,Student_304,Civil,Male,22,Scholarship,88.2,3.1,3.2,61.0,65,46,First,Yes
+STU1305,Student_305,Electronics,Male,22,Self-Financed,82.3,2.3,2.36,74.0,95,73,Second,No
+STU1306,Student_306,Electrical,Male,23,Regular,69.5,3.0,2.76,52.0,70,55,Fourth,No
+STU1307,Student_307,Electrical,Male,21,Regular,74.4,1.0,3.63,73.0,65,74,Fourth,Yes
+STU1308,Student_308,Electronics,Female,18,Regular,75.0,6.1,-0.4,75.0,82,69,Fourth,No
+STU1309,Student_309, ELECTRICAL,Female,22,Regular,55.5,3.4,3.12,75.0,57,55,Second,Yes
+STU1310,Student_310,Electrical,MALE,23,Regular,69.8,4.0,2.93,58.0,72,,Third,No
+STU1311,Student_311,Electronics,Male,23,Regular,52.8,1.2,3.56,48.0,55,41,Fourth,No
+STU1312,Student_312,Civil,Female,18, regular,84.8,2.9,2.75,73.0,75,,First,Yes
+STU1313,Student_313,Electronics,Male,18,Regular,88.0,3.9,3.1,78.0,87,85,Second,No
+STU1314,Student_314,Electronics,Male,23,Regular,81.7,3.6,2.45,98.0,75,74,Second,No
+STU1315,Student_315,Civil,Female,20,Regular,57.4,2.1,1.91,84.0,62,43,Second,No
+STU1316,Student_316,Electronics,Female,23,Regular,75.7,4.3,2.72,66.0,59,69,Fourth,No
+STU1317,Student_317,Computer,Male,24,Regular,77.2,5.0,3.36,89.0,,75,Second,No
+STU1318,Student_318,Computer,Female,19,Regular,66.2,3.9,,55.0,missing,40,Fourth,No
+STU1319,Student_319,Computer,Male,19,Regular,100.0,2.5,2.59,81.0,94,67,First,No
+STU1320,Student_320,Electrical,Female,23,Regular,77.4,2.7,2.44,66.0,75,35,Fourth,Yes
+STU1321,Student_321,Electronics,Male,21,self-financed,74.0,2.4,2.71,70.0,78,75,First,No
+STU1322,Student_322,Mechanical,Male,19,Regular,75.3,2.7,2.71,76.0,79,61,Second,No
+STU1323,Student_323,Electronics,Female,20,Regular,81.7,4.1,2.77,68.0,60,67,Third,No
+STU1324,Student_324,Computer,Male,20,Regular,100.0,4.5,2.4,75.0,72,76,Third,Yes
+STU1325,Student_325,Mechanical,Male,23,Regular,83.1,1.4,3.24,69.0,43,43,Second,NO
+STU1326,Student_326,Computer,MALE,21,Regular,64.7,2.5,2.18,52.0,42,,First,No
+STU1327,Student_327,Electronics,Male,22,Regular,94.1,2.1,2.88,57.0,,51,First,No
+STU1328,Student_328,Electronics,Female,21,Regular,57.2,1.1,3.83,60.0,66,62,First,Yes 
+STU1329,Student_329,Computer,Male,23,Regular,64.4,1.6,2.03,89.0,68,54,Second,Yes
+STU1330,Student_330,Civil,Female,20,Scholarship,83.1,3.7,2.68,66.0,64,68,Second,No
+STU1331,Student_331,civil ,Male,20,Regular,87.8,3.7,3.45,81.0,93,82,Second,No
+STU1332,Student_332,Civil,Female,23,Self-Financed,80.6,4.3,3.53,86.0,61,73,First,No
+STU1333,Student_333,Computer,Male,22,Regular,78.3,0.2,2.43,61.0,62,77,First,No
+STU1334,Student_334,Computer,Male,20,Self-Financed,65.1,1.6,2.51,38.0,55,51,Fourth,Yes
+STU1335,Student_335,Computer,Male,20,Regular,87.7,,3.03,71.0,64,64,Third, yes 
+STU1336,Student_336,COMPUTER,Male,18,Self-Financed,81.7,1.6,2.68,63.0,55,66,Second,Yes
+STU1337,Student_337,Electronics,Female,19,Self-Financed,81.6,6.6,,79.0,89,71,Second,Yes
+STU1338,Student_338,Electrical,other ,18,SCHOLARSHIP ,80.2,3.0,3.68,79.0,85,82,Third,No
+STU1339,Student_339,Computer,Male,21,Self-Financed,69.6,4.2,2.76,62.0,71,76,Second,No
+STU1340,Student_340,COMPUTER,Male,23,Regular,69.0,2.9,2.9,65.0,55,54,Third,No
+STU1341,Student_341,Electronics,Male,18,Scholarship,89.6,3.1,3.07,,74,74,Second,Yes
+STU1342,Student_342,Mechanical,Female,18,Regular,69.5,2.3,2.95,62.0,71,66,First,No
+STU1343,Student_343,Civil,Other,22,Scholarship,,2.0,1.41,47.0,49,59,Second,No
+STU1344,Student_344,Electrical,Male,23,Regular,67.4,0.6,2.61,82.0,68,54,First,No
+STU1345,Student_345,Civil,Male,22,Regular,83.7,2.9,3.16,66.0,92,67,Fourth,No
+STU1346,Student_346,Electrical,Female,24,Regular,85.3,4.0,2.5,70.0,74,86,Fourth,Yes
+STU1347,Student_347,Civil,Male,20, regular,65.0,3.7,3.26,77.0,70,65,First,Yes
+STU1348,Student_348,Civil,Male,20,Regular,64.3,2.3,3.61,61.0,75,65,Second,No
+STU1349,Student_349,Electrical,Male,24,Regular,54.1,3.3,3.95,55.0,68,81,Fourth,Yes
+STU1350,Student_350, ELECTRICAL,Male,21,Regular,95.4,4.8,3.1,57.0,75,52,Third,No
+STU1351,Student_351,Civil,Female,22,Regular,84.5,4.8,3.18,72.0,71,71,Third,No
+STU1352,Student_352,Computer,Female,22,Self-Financed,79.0,1.1,4.0,71.0,75,62,Third,No
+STU1353,Student_353,Electronics,Male,19,Regular,65.0,5.1,2.39,60.0,57,74,First,No
+STU1354,Student_354,Mechanical,Male,20,Regular,74.7,3.2,3.34,78.0,84,82,Second,No
+STU1355,Student_355,Electronics,Female,21,Regular,93.7,3.9,3.8,89.0,84,100,Third,No
+STU1356,Student_356,Electronics,Female,18,Regular,69.3,4.6,3.49,73.0,97,91,Third,Yes
+STU1357,Student_357,Computer,Male,22,Regular,78.4,1.9,2.27,57.0,58,56,Fourth,Yes
+STU1358,Student_358,Civil,Male,22,Scholarship,84.3,0.4,2.42,54.0,81,81,First,No
+STU1359,Student_359,Electrical,Female,22,Scholarship,89.3,2.2,2.59,63.0,73,56,First,Yes
+STU1360,Student_360,Electrical,Male,23,Regular,73.0,4.3,2.72,60.0,83,40,First,Yes
+STU1361,Student_361,Electrical,Male,19,Regular,,3.0,3.08,51.0,59,75,Third,No
+STU1362,Student_362,Electrical,Female,23,Regular,75.6,2.5,3.45,58.0,66,61,Third,Yes
+STU1363,Student_363,Electrical,Male,19,Regular,78.5,3.3,2.99,69.0,78,62,First,No
+STU1364,Student_364,Computer,Male,21,Regular,79.5,1.8,2.61,77.0,81,53,First,No
+STU1365,Student_365,Electronics,Female,20,Regular,66.9,3.4,2.59,64.0,51,76,Second,No
+STU1366,Student_366,Electronics,Female,18,Self-Financed,48.7,3.8,3.14,55.0,68,48,Fourth,No
+STU1367,Student_367, electronics ,Male,20,Regular,100.0,3.7,3.04,69.0,57,81,Second,No
+STU1368,Student_368,Electronics,Male,24,Regular,70.3,1.5,3.82,57.0,64,71,Second,No
+STU1369,Student_369,Computer,Female,20,Regular,69.0,4.3,2.64,72.0,55,81,Fourth,No
+STU1370,Student_370,Computer,Female,19,Regular,81.3,3.3,2.59,50.0,62,53,Fourth,No
+STU1371,Student_371,Computer,Male,23,Regular,81.2,3.1,1.92,77.0,87,68,Third,Yes
+STU1372,Student_372,Computer,Male,24,Regular,95.7,4.9,3.27,62.0,62,73,Fourth,No
+STU1373,Student_373,Computer,Male,21,Regular,56.5,4.0,3.06,92.0,84,91,Third,No
+STU1374,Student_374,Mechanical,Male,19,self-financed,64.7,3.4,2.26,68.0,83,66,Second,No
+STU1375,Student_375,Electronics,Female,20,SCHOLARSHIP ,100.0,2.3,2.7,67.0,72,63,Third,No
+STU1376,Student_376,Computer,Female,18,Scholarship,73.9,6.8,2.4,74.0,99,87,Fourth,No
+STU1377,Student_377,Electrical,Male,23,Scholarship,83.1,3.5,2.83,77.0,79,67,Fourth,Yes
+STU1378,Student_378,Electronics,Male,18,Scholarship,66.3,2.1,2.32,52.0,62,40,Fourth,No
+STU1379,Student_379,Electrical,Female,24, regular,88.4,2.1,3.73,71.0,74,83,First,No
+STU1380,Student_380,Computer,Female,22,Regular,90.4,4.4,2.76,59.0,66,74,Third,No
+STU1381,Student_381,Computer,other ,21,Regular,80.5,2.1,3.64,81.0,98,61,Second,Yes
+STU1382,Student_382,Computer,Female,21,self-financed,87.0,4.8,5.7,53.0,68,58,Fourth,No
+STU1383,Student_383,Mechanical,Female,18,Self-Financed,90.9,2.2,2.47,84.0,88,72,First,No
+STU1384,Student_384,Mechanical,Female,22,Regular,86.4,2.1,3.03,70.0,70,34,Second,No
+STU1385,Student_385,Mechanical,Female,24,Scholarship,76.7,,3.02,90.0,88,71,First,No
+STU1386,Student_386,Computer,Female,20,Regular,79.9,5.1,2.69,83.0,96,60,Third,No
+STU1387,Student_387,Electronics,Male,21,Regular,74.2,4.3,3.33,74.0,85,88,Second,Yes
+STU1388,Student_388,COMPUTER,Female,19,self-financed,80.5,1.6,3.56,54.0,62,76,Third,No
+STU1389,Student_389,Computer,Female,22,Self-Financed,65.0,7.3,3.17,,75,78,First,No
+STU1390,Student_390,Electronics,Male,19,Self-Financed,64.6,0.6,1.99,36.0,51,31,First,Yes 
+STU1391,Student_391,Computer,Female,22,Scholarship,70.0,,2.84,65.0,74,62,Fourth,No
+STU1392,Student_392,Electronics,Female,21,Regular,72.2,3.4,2.8,61.0,58,49,Third,No
+STU1393,Student_393,Computer,Male,22,Regular,89.5,5.2,3.29,91.0,77,90,Fourth, yes 
+STU1394,Student_394,Mechanical,Female,21,Regular,88.4,1.8,2.25,79.0,,70,Second,No
+STU1395,Student_395,Electrical,Male,18,Regular,70.3,4.9,3.01,70.0,78,78,Second,No
+STU1396,Student_396,Computer,Female,24,Regular,71.6,0.5,3.0,71.0,73,61,Third,No
+STU1397,Student_397,Mechanical,Female,19,Regular,66.5,2.3,3.75,73.0,82,76,Third,No
+STU1398,Student_398,Computer,Female,22,Scholarship,,2.7,2.27,68.0,72,66,Second,No
+STU1399,Student_399,Electronics,Female,24, regular,89.7,4.4,2.82,72.0,75,70,First,No
+STU1400,Student_400,Electronics,Male,22,self-financed,55.3,4.5,2.99,62.0,93,65,Second,No
+STU1401,Student_401,Civil,Female,20,Scholarship,100.0,3.7,3.73,94.0,85,99,Second,No
+STU1402,Student_402,Mechanical,Male,20,Self-Financed,73.6,4.2,2.72,70.0,68,74,First,No
+STU1403,Student_403,Computer,Female,24,Regular,78.9,0.9,2.12,74.0,67,39,First,No
+STU1404,Student_404,Mechanical,Male,24,Regular,82.6,4.5,2.6,69.0,77,67,Second,Yes
+STU1405,Student_405,Computer,Female,20,Scholarship,70.6,3.1,2.89,64.0,67,64,Third,No
+STU1406,Student_406,Electronics,Male,20,Scholarship,71.9,2.2,3.66,69.0,60,57,Fourth,No
+STU1407,Student_407,Electrical,Female,22,Regular,63.9,2.0,1.96,35.0,45,61,First, yes 
+STU1408,Student_408,Computer,Female,19,Self-Financed,77.4,4.5,3.35,75.0,85,76,First,No
+STU1409,Student_409,Computer,Female,18,Regular,58.9,2.2,2.56,46.0,67,63,Second,No
+STU1410,Student_410,Electronics,Female,19,Regular,100.0,3.3,2.2,62.0,65,60,Fourth,No
+STU1411,Student_411,Civil,Male,20,SCHOLARSHIP ,71.0,3.6,2.5,68.0,65,65,First,No
+STU1412,Student_412,Civil,Male,18,Self-Financed,63.7,1.9,2.38,64.0,73,60,First,No
+STU1413,Student_413,Civil,Female,20,Regular,100.0,5.1,3.28,69.0,76,64,Third,No
+STU1414,Student_414,Electronics,Female,20,Self-Financed,55.5,3.1,3.0,71.0,84,73,Fourth,No
+STU1415,Student_415,Electrical,Male,24,Regular,97.4,4.8,3.23,86.0,80,66,First,No
+STU1416,Student_416,Electronics,Female,21,Regular,82.8,2.4,2.7,,80,72,First,No
+STU1417,Student_417,Computer,Female,19,Scholarship,77.0,0.5,3.47,82.0,66,86,Second,No
+STU1418,Student_418,Electronics,Female,24,Regular,69.6,3.4,2.62,54.0,63,53,Fourth,No
+STU1419,Student_419,Civil,Male,18,Regular,79.9,4.0,3.47,74.0,74,50,Third,Yes
+STU1420,Student_420,Computer,Male,22,Self-Financed,71.6,4.4,1.99,62.0,64,69,Third,Yes
+STU1421,Student_421,Computer,Male,22,Self-Financed,74.6,2.8,2.47,71.0,58,50,Third,No
+STU1422,Student_422, ELECTRICAL,Male,22,Regular,,5.7,3.04,63.0,69,56,First,No
+STU1423,Student_423, ELECTRICAL,Female,20,Regular,72.5,0.0,2.78,62.0,42,65,Fourth,Yes
+STU1424,Student_424,Computer,Male,21,Regular,87.3,2.0,1.94,53.0,48,55,Third,No
+STU1425,Student_425,civil ,Female,24,Regular,64.4,3.2,3.41,74.0,86,63,Second,No
+STU1426,Student_426,Civil,Male,21,Scholarship,78.4,1.6,3.29,56.0,58,59,Second,No
+STU1427,Student_427,Electronics,Female,19,Regular,77.4,6.1,2.7,,95,87,Third,No
+STU1428,Student_428,Electronics,Male,22,Regular,75.1,4.3,3.57,61.0,57,85,First,No
+STU1429,Student_429,Computer,Male,22,Regular,74.7,4.8,4.0,63.0,66,85,First,Yes
+STU1430,Student_430, ELECTRICAL,Female,18,Regular,73.1,2.8,,65.0,70,73,First,No
+STU1431,Student_431,COMPUTER,Male,24,Regular,86.5,3.5,2.07,,63,78,Second,Yes
+STU1432,Student_432,Computer,Male,18,Regular,78.2,3.2,2.1,58.0,67,63,Fourth, yes 
+STU1433,Student_433,Computer,Male,19,Regular,92.0,0.7,2.91,73.0,82,64,First,Yes 
+STU1434,Student_434,Civil,Female,24,Self-Financed,66.6,2.2,3.12,42.0,62,42,Third,No
+STU1435,Student_435,Computer,Female,21,Regular,63.7,4.7,4.0,82.0,82,72,Third,Yes
+STU1436,Student_436,Civil,Male,18,Regular,,2.2,2.81,87.0,57,64,Third,No
+STU1437,Student_437,Civil,Male,22,Regular,79.4,4.0,3.03,89.0,89,77,Second,Yes
+STU1438,Student_438,Electronics,Female,24,Self-Financed,65.8,1.4,,42.0,48,48,Third,No
+STU1439,Student_439,Civil,Male,19,Scholarship,85.0,2.1,2.42,83.0,84,83,Fourth,No
+STU1440,Student_440,Electronics,other ,21,Self-Financed,78.6,2.8,3.05,73.0,55,59,Fourth,No
+STU1441,Student_441,Electronics,Female,23,Self-Financed,68.4,2.9,3.32,69.0,73,71,First,Yes
+STU1442,Student_442,Civil,Male,18,Regular,66.6,3.1,3.63,97.0,96,71,Third,No
+STU1443,Student_443,Electrical,Male,22,Regular,89.7,3.9,3.14,66.0,56,45,First,No
+STU1444,Student_444,Computer,Female,20,Regular,85.7,2.2,1.83,60.0,63,81,Third,No
+STU1445,Student_445,civil ,Female,24,Regular,82.9,1.8,2.43,86.0,79,61,Second,Yes 
+STU1446,Student_446,Computer,Female,23,Regular,77.5,4.1,3.07,60.0,78,76,Fourth,No
+STU1447,Student_447,Computer,Male,20,Scholarship,87.3,1.7,2.28,67.0,71,77,Third,No
+STU1448,Student_448,Computer,Male,19,Regular,58.2,2.2,2.39,73.0,81,49,Fourth,Yes
+STU1449,Student_449,Civil,Male,21,Regular,99.9,4.9,2.27,91.0,89,93,First,No
+STU1450,Student_450,Electronics,Male,20,Self-Financed,69.3,1.4,3.64,70.0,68,71,Third,Yes
+STU1451,Student_451,Electronics,Female,20,Scholarship,52.8,3.1,2.61,57.0,65,78,Second,NO
+STU1452,Student_452,Computer,Female,21,Scholarship,78.1,5.9,3.26,82.0,80,81,Fourth,No
+STU1453,Student_453,Computer,Female,18,Self-Financed,74.7,4.7,3.52,65.0,77,84,First,Yes
+STU1454,Student_454,Electronics,Female,21,Self-Financed,98.9,1.1,1.96,57.0,64,57,First,No
+STU1455,Student_455,Computer,Female,21,Self-Financed,73.9,4.3,2.12,70.0,82,50,Fourth,No
+STU1456,Student_456,Civil,other ,21,Regular,71.0,4.6,3.6,66.0,73,56,Third,Yes
+STU1457,Student_457,Civil,Female,19,Self-Financed,87.3,2.3,2.47,75.0,91,50,Fourth,No
+STU1458,Student_458,Civil,Female,24,Self-Financed,70.3,3.1,3.03,72.0,63,78,First,No
+STU1459,Student_459,Electrical,Female,23,Regular,94.8,3.4,2.74,79.0,59,56,Fourth,No
+STU1460,Student_460,Computer,Male,22,Regular,85.3,3.0,2.27,,73,72,Fourth,Yes
+STU1461,Student_461,Mechanical,Male,21,Regular,84.2,2.6,3.0,53.0,69,,Fourth,No
+STU1462,Student_462, ELECTRICAL,Male,24,Regular,88.5,4.4,3.9,66.0,71,70,First,No
+STU1463,Student_463,Electrical,Male,22,Regular,-5.0,4.1,3.25,61.0,48,52,Fourth,No
+STU1464,Student_464,Electronics,MALE,19,Self-Financed,80.2,3.8,3.07,61.0,70,67,Third,No
+STU1465,Student_465,Civil,Female,19,Regular,86.8,4.2,2.41,78.0,70,82,Second,Yes
+STU1466,Student_466,Electronics,Male,24,Regular,77.4,3.4,3.05,53.0,44,,Third,No
+STU1467,Student_467,Electronics,other ,24,SCHOLARSHIP ,77.2,5.7,3.79,93.0,85,96,Third,Yes
+STU1468,Student_468,Electrical,Male,18,Regular,81.2,3.9,2.53,72.0,84,61,Fourth,No
+STU1469,Student_469,Electronics,Male,23,Regular,76.4,3.5,3.33,57.0,78,78,First,No
+STU1470,Student_470,Civil,Female,22,Self-Financed,83.0,3.9,3.68,63.0,72,60,First,No
+STU1471,Student_471,COMPUTER,Female,23,Self-Financed,90.2,3.8,3.1,76.0,74,79,Third,No
+STU1472,Student_472,Civil, female ,18,Self-Financed,76.9,1.3,2.73,65.0,70,70,Fourth,No
+STU1473,Student_473,Mechanical,Female,19,Regular,76.6,3.0,2.87,93.0,77,77,First,Yes
+STU1474,Student_474,Mechanical,Male,20,Self-Financed,90.7,0.5,3.22,67.0,99,53,Third,No
+STU1475,Student_475,Civil,Male,20,Self-Financed,82.7,4.1,2.62,61.0,74,64,First,No
+STU1476,Student_476,Electrical,Male,23,Scholarship,83.1,1.1,3.28,67.0,72,49,Fourth,No
+STU1477,Student_477,Mechanical,Male,21,Self-Financed,74.6,3.6,3.4,74.0,73,63,Third,NO
+STU1478,Student_478,Electrical,Female,23,Regular,73.7,2.4,1.94,67.0,75,57,Third,No
+STU1479,Student_479,Electrical,Male,21,Regular,97.9,5.3,3.18,88.0,74,69,Third,No
+STU1480,Student_480,Civil,Female,22,Regular,125.0,0.4,2.7,73.0,71,56,Third,No
+STU1481,Student_481,Mechanical,Female,22,Self-Financed,89.3,0.0,3.06,74.0,86,83,Fourth,No
+STU1482,Student_482,Computer,Male,21,Scholarship,78.2,8.0,2.93,73.0,85,96,Third,Yes
+STU1483,Student_483,Electronics,Male,22,Regular,73.6,0.4,3.1,52.0,80,72,Third,No
+STU1484,Student_484,Electronics,Male,21,Scholarship,54.4,0.9,2.45,57.0,59,63,Fourth,No
+STU1485,Student_485,Electrical,Female,21,Self-Financed,82.2,0.0,4.0,,91,65,First,No
+STU1486,Student_486,Mechanical,Female,21,Scholarship,93.6,4.1,2.82,100.0,91,84,Third,No
+STU1487,Student_487,Electrical,Male,23,Self-Financed,62.6,2.4,2.82,83.0,74,70,Fourth,No
+STU1488,Student_488,Electronics,Male,18,Scholarship,65.1,3.8,4.0,70.0,,69,Fourth,No
+STU1489,Student_489,Electronics,Male,20,Regular,65.5,3.0,2.54,70.0,62,59,Fourth,Yes
+STU1490,Student_490,Computer,Female,19,Scholarship,83.7,3.7,2.64,60.0,60,38,Third,No
+STU1491,Student_491,Electrical,Female,18,Self-Financed,63.6,3.5,2.96,59.0,45,67,Second,No
+STU1492,Student_492,Electronics,Female,18,Self-Financed,,3.9,3.64,90.0,98,86,Third,No
+STU1493,Student_493,Electronics,Male,21,Regular,67.1,2.8,3.28,76.0,82,77,Third,Yes
+STU1494,Student_494,mechanical,Male,21,Regular,70.1,0.7,2.69,74.0,92,70,First,No
+STU1495,Student_495,Electronics,Male,23,Self-Financed,71.5,2.2,3.55,88.0,,76,First,No
+STU1496,Student_496,Electronics,Male,23,Regular,89.7,2.8,3.31,100.0,100,86,First,No
+STU1497,Student_497,Computer,Male,20,Regular,78.7,2.7,2.76,82.0,69,67,Second,No
+STU1498,Student_498,Electronics,Female,19,Regular,85.5,3.0,3.14,75.0,79,77,First,No
+STU1499,Student_499,Mechanical,Male,20,Regular,61.6,1.8,2.79,73.0,73,72,Second,No
+STU1500,Student_500,Computer,Male,24,Regular,63.4,4.3,2.98,61.0,65,80,First,No
+STU1501,Student_501,Electrical,Female,22,Regular,91.6,8.0,1.6,73.0,94,83,First,Yes
+STU1502,Student_502,Electrical,Female,19,Regular,72.7,1.1,3.73,80.0,79,55,Fourth,No
+STU1503,Student_503,Computer,Female,18,Regular,75.4,3.1,3.57,69.0,70,64,Fourth,No
+STU1504,Student_504,Computer,Female,24,Self-Financed,87.2,0.0,3.16,57.0,66,54,First,Yes
+STU1505,Student_505,Electronics,Female,19,Self-Financed,58.9,3.5,3.74,61.0,77,70,Second,Yes 
+STU1506,Student_506,Electrical,Male,20,Scholarship,59.5,2.9,3.08,56.0,60,49,Third,No
+STU1507,Student_507,Computer, female ,19,Regular,75.9,3.1,1.91,67.0,53,65,Third,No
+STU1508,Student_508,Mechanical,Female,21,Scholarship,99.1,5.4,3.06,74.0,79,82,Third,No
+STU1509,Student_509,Computer,Male,22,Regular,60.5,4.4,2.82,72.0,87,73,Third, yes 
+STU1510,Student_510,Mechanical,Female,18,Scholarship,86.4,2.4,2.27,72.0,62,53,Third,No
+STU1511,Student_511,Civil,Male,24,Regular,82.6,4.2,3.25,57.0,58,50,First,No
+STU1512,Student_512,Electronics,Female,23,Regular,66.4,6.3,2.05,48.0,71,52,Second,No
+STU1513,Student_513,Civil,Male,18,Self-Financed,,3.5,2.14,58.0,69,70,Fourth,No
+STU1514,Student_514,Computer,Male,19,Regular,68.8,2.4,3.81,73.0,73,94,Fourth,No
+STU1515,Student_515,Electronics,Male,22,Regular,68.9,3.9,3.65,52.0,60,55,First,Yes 
+STU1516,Student_516,Electronics,Female,18,Self-Financed,59.1,4.4,3.12,80.0,,81,First,No
+STU1517,Student_517,Computer,Male,19,Self-Financed,50.9,3.0,3.65,84.0,100,79,Fourth,No
+STU1518,Student_518,Computer,Male,21,Regular,94.7,2.2,2.41,55.0,76,76,Fourth, yes 
+STU1519,Student_519,Mechanical,Female,24,Self-Financed,69.7,3.3,2.59,85.0,90,52,First,Yes
+STU1520,Student_520,Civil,Female,20,Regular,62.4,5.8,2.98,68.0,47,55,First,No
+STU1521,Student_521,Electronics,Male,22,Regular,59.1,3.5,2.89,80.0,83,88,Third,No
+STU1522,Student_522,mechanical,Male,22,Regular,76.2,,3.15,69.0,84,57,Fourth,Yes
+STU1523,Student_523,civil ,Female,24,Regular,67.9,4.7,2.51,74.0,76,65,Second,No
+STU1524,Student_524,mechanical,Female,23,Self-Financed,69.0,5.4,2.68,80.0,77,69,Second,Yes
+STU1525,Student_525,Electronics, female ,21,self-financed,89.2,3.1,3.84,73.0,76,60,Third,Yes
+STU1526,Student_526,Electronics,Male,18, regular,93.9,5.5,3.54,72.0,95,76,Third,No
+STU1527,Student_527,Civil,Male,24,Regular,90.0,1.5,2.86,48.0,54,59,First,Yes
+STU1528,Student_528,Electronics,Female,19,Regular,92.7,3.1,2.74,59.0,83,100,Second,No
+STU1529,Student_529,Electrical,Male,19,Scholarship,50.0,4.0,4.0,68.0,83,62,Third,No
+STU1530,Student_530,Computer,Male,18,Regular,97.3,3.4,2.54,47.0,54,61,Second,No
+STU1531,Student_531,Electrical,Male,22,Regular,64.0,4.7,4.0,58.0,75,44,Second,Yes
+STU1532,Student_532,Electrical, female ,19,Regular,100.0,6.1,2.82,71.0,90,63,Second,No
+STU1533,Student_533,Electronics,Male,19,Regular,76.4,2.5,3.41,83.0,76,67,Fourth,No
+STU1534,Student_534,Mechanical,Male,18,Self-Financed,94.3,3.2,2.72,70.0,60,53,Second,Yes
+STU1535,Student_535,Electronics,Male,19,Regular,83.0,2.0,3.99,79.0,68,73,Fourth,Yes
+STU1536,Student_536,Computer,Female,19,Regular,82.5,2.8,2.87,62.0,83,52,Fourth,Yes
+STU1537,Student_537,Electronics,Male,24,Regular,79.6,2.2,2.93,56.0,57,48,Third,No
+STU1538,Student_538,Electrical,Female,24,Self-Financed,100.0,5.4,2.02,,75,56,Second,No
+STU1539,Student_539,Computer,Male,21,Scholarship,61.5,,3.25,65.0,76,57,Second,No
+STU1540,Student_540,Civil, female ,19,Regular,69.6,5.8,2.89,64.0,56,55,Third,No
+STU1541,Student_541,Computer,Other,21,Regular,86.3,0.0,2.96,73.0,73,48,First,No
+STU1542,Student_542,Computer,Male,20,SCHOLARSHIP ,80.6,2.9,3.7,78.0,87,85,First,Yes
+STU1543,Student_543,Electronics,Female,21,SCHOLARSHIP ,76.8,3.2,3.8,88.0,87,100,Third,No
+STU1544,Student_544,Computer,Male,19,Regular,69.4,3.4,3.0,72.0,80,73,First,No
+STU1545,Student_545,Civil,Female,19,Regular,79.9,7.1,3.65,94.0,97,80,Fourth,No
+STU1546,Student_546,Electronics,Male,18,Regular,74.8,2.9,2.49,76.0,71,,First,No
+STU1547,Student_547,Mechanical,Male,21,Regular,72.5,1.6,2.83,48.0,66,70,Fourth,Yes
+STU1548,Student_548,Electrical,Female,18,Regular,87.9,3.4,3.39,71.0,67,72,Second,No
+STU1549,Student_549,Mechanical,Male,21,Regular,59.1,1.5,2.36,63.0,73,66,Third,No
+STU1550,Student_550,civil ,Male,20,Regular,82.9,5.1,1.56,65.0,81,81,Second,No
+STU1551,Student_551,Computer,Male,21,Self-Financed,73.9,0.9,3.21,77.0,68,66,First,No
+STU1552,Student_552,Electrical,Female,21,Regular,63.9,2.8,2.78,59.0,67,54,Third,No
+STU1553,Student_553,Civil,Male,22,Regular,72.1,5.1,3.18,78.0,86,72,Fourth,Yes 
+STU1554,Student_554,Computer,Female,20,Regular,77.0,4.1,1.88,56.0,38,46,First,No
+STU1555,Student_555,Mechanical,Male,21,Scholarship,81.7,,2.87,84.0,80,81,Second,No
+STU1556,Student_556,Civil,Male,18,Regular,94.5,4.5,2.68,84.0,91,67,Fourth,No
+STU1557,Student_557,civil ,Male,19,Scholarship,63.9,3.1,2.89,86.0,85,79,Second,No
+STU1558,Student_558,Electrical,Male,20,Regular,100.0,3.8,2.46,77.0,74,66,Second,NO
+STU1559,Student_559,Civil,Female,20,Regular,79.0,2.9,2.67,75.0,79,73,Second,No
+STU1560,Student_560,Electronics,Male,23,Regular,67.8,3.3,2.32,56.0,48,39,Third,No
+STU1561,Student_561,Civil,Female,23,Regular,91.9,0.5,3.93,69.0,93,82,First,Yes 
+STU1562,Student_562,Civil,MALE,20,Regular,75.8,4.0,2.2,69.0,50,50,Fourth, yes 
+STU1563,Student_563,Mechanical,Female,23,Regular,60.0,2.6,2.7,54.0,40,60,Second,No
+STU1564,Student_564,Electronics,Male,18,Regular,71.5,1.6,2.69,55.0,69,48,Second,No
+STU1565,Student_565,Electronics,Male,20,Self-Financed,71.6,2.7,3.29,91.0,81,82,Third,No
+STU1566,Student_566,Computer,Female,22,self-financed,53.1,3.1,3.68,73.0,68,80,Second, yes 
+STU1567,Student_567,Civil,Male,21,Self-Financed,89.9,3.0,2.67,63.0,67,74,Fourth,No
+STU1568,Student_568,Electrical,Male,19,Regular,67.9,5.4,3.14,76.0,87,76,Third,No
+STU1569,Student_569,Computer,Male,19,Scholarship,77.2,3.9,2.6,73.0,76,66,First,No
+STU1570,Student_570,Mechanical,Male,24,Scholarship,100.0,3.1,3.82,70.0,88,64,Third,No
+STU1571,Student_571,Electrical,Male,23,Regular,62.0,5.5,3.49,67.0,93,70,Fourth,No
+STU1572,Student_572,Computer,Male,20,Regular,87.7,2.6,3.05,64.0,84,58,First,No
+STU1573,Student_573,Mechanical,Female,20,Self-Financed,76.4,4.1,3.22,78.0,66,75,Third,No
+STU1574,Student_574,Civil,Male,19,Self-Financed,81.2,3.3,2.55,69.0,66,65,Third,No
+STU1575,Student_575,Computer,Male,24,Regular,,0.0,2.63,38.0,45,47,Fourth,Yes
+STU1576,Student_576,Civil,Female,21,Regular,96.0,3.0,3.83,76.0,,65,First,No
+STU1577,Student_577,Mechanical,Female,23,Regular,94.0,6.0,2.84,67.0,73,58,Second,Yes
+STU1578,Student_578,Civil,Male,19,Regular,98.1,3.3,2.69,73.0,82,61,First,No
+STU1579,Student_579,Computer,Female,21,Scholarship,62.2,4.3,2.37,63.0,67,43,Second,NO
+STU1580,Student_580,Electronics,Male,24,Scholarship,76.4,1.7,2.83,64.0,72,57,First,Yes
+STU1581,Student_581,Computer,Male,20,Self-Financed,62.4,1.6,2.05,58.0,44,50,Third,Yes
+STU1582,Student_582,Civil,Male,23,Scholarship,100.0,,2.52,99.0,70,71,Fourth,NO
+STU1583,Student_583, ELECTRICAL,Female,19,Scholarship,59.5,2.9,3.43,59.0,58,62,Second,No
+STU1584,Student_584,Computer,Male,21,Regular,80.5,5.4,2.61,64.0,70,missing,First,NO
+STU1585,Student_585,Computer,Female,22,Regular,93.6,6.1,3.27,100.0,100,100,First,No
+STU1586,Student_586,Electronics,Male,24,Self-Financed,86.1,2.1,2.74,60.0,47,48,Second,Yes
+STU1587,Student_587,Electrical,Male,21,Self-Financed,92.1,3.5,3.63,64.0,83,46,Third,No
+STU1588,Student_588,Electrical,Female,24,Scholarship,70.7,2.5,2.18,55.0,45,58,Fourth,Yes
+STU1589,Student_589,Civil,Male,21,Self-Financed,78.4,4.2,3.45,64.0,76,75,First,No
+STU1590,Student_590,Computer,Male,23,Regular,87.2,0.8,1.98,55.0,46,48,Second,No
+STU1591,Student_591,Civil,Female,18,Self-Financed,84.3,2.0,2.9,78.0,66,74,Second,No
+STU1592,Student_592,Computer,Male,22,self-financed,84.6,2.9,3.77,72.0,74,61,Third,No
+STU1593,Student_593,mechanical,Female,24,Regular,93.0,0.0,3.96,65.0,72,69,Second,Yes
+STU1594,Student_594,Mechanical,Male,24,Self-Financed,100.0,4.6,1.86,,100,95,Second,No
+STU1595,Student_595,Computer,Male,21,Regular,83.7,4.6,1.66,71.0,73,76,Third,No
+STU1596,Student_596,Civil,Male,22,self-financed,73.7,1.8,3.04,84.0,78,83,Third,No
+STU1597,Student_597,Electronics,Male,24, regular,77.5,1.6,1.92,62.0,73,77,Second,No
+STU1598,Student_598, ELECTRICAL,Male,21,Regular,60.7,4.1,3.42,68.0,76,71,Third,No
+STU1599,Student_599,Electronics,Male,19,Scholarship,80.4,1.0,2.79,55.0,64,48,Second,No
+STU1600,Student_600,Civil,Female,18,Regular,84.7,2.6,2.41,55.0,63,59,Fourth,No
+STU1262,Student_262,Computer,Male,22,Self-Financed,78.6,4.3,2.92,55.0,67,72,First,Yes
+STU1133,Student_133,Computer,Other,22,SCHOLARSHIP ,75.1,3.7,2.84,47.0,60,65,Second,Yes
+STU1576,Student_576,Civil,Female,21,Regular,96.0,3.0,3.83,76.0,,65,First,No
+STU1455,Student_455,Computer,Female,21,Self-Financed,73.9,4.3,2.12,70.0,82,50,Fourth,No
+STU1338,Student_338,Electrical,other ,18,SCHOLARSHIP ,80.2,3.0,3.68,79.0,85,82,Third,No
+STU1581,Student_581,Computer,Male,20,Self-Financed,62.4,1.6,2.05,58.0,44,50,Third,Yes
+STU1317,Student_317,Computer,Male,24,Regular,77.2,5.0,3.36,89.0,,75,Second,No
+STU1440,Student_440,Electronics,other ,21,Self-Financed,78.6,2.8,3.05,73.0,55,59,Fourth,No
+STU1054,Student_054,Civil,Male,19,Regular,46.6,5.6,4.0,57.0,72,67,First,Yes
+STU1398,Student_398,Computer,Female,22,Scholarship,,2.7,2.27,68.0,72,66,Second,No
+STU1061,Student_061,Computer,Male,19, regular,77.8,4.3,2.28,68.0,62,52,Second,No
+STU1586,Student_586,Electronics,Male,24,Self-Financed,86.1,2.1,2.74,60.0,47,48,Second,Yes
+STU1159,Student_159_copy,Computer, female ,23,SCHOLARSHIP ,86.4,5.3,,62.0,83,65,First,No
+STU1508,Student_508_copy,Mechanical,Female,21,Scholarship,98.1,5.4,3.06,74.0,79,82,Third,No
+STU1150,Student_150_copy,Civil,Male,18,Regular,60.2,5.8,3.47,69.0,84,66,Fourth,No
+STU1350,Student_350_copy, ELECTRICAL,Male,21,Regular,94.4,4.8,3.1,57.0,75,52,Third,No
+STU1181,Student_181_copy,Electronics,Male,20,Regular,67.6,2.2,2.33,67.0,74,67,Third,No
+STU1241,Student_241_copy,Electrical,Female,23,Scholarship,76.2,3.4,2.66,49.0,69,51,Fourth,No
+STU1478,Student_478_copy,Electrical,Female,23,Regular,72.7,2.4,1.94,67.0,75,57,Third,No
+STU1592,Student_592_copy,Computer,Male,22,self-financed,83.6,2.9,3.77,72.0,74,61,Third,No
